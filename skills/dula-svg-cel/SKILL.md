@@ -144,6 +144,12 @@ brush direction.
 - A rigid settle after an in-shot drawing change (drop 9 px, overshoot -3, rest, on twos) gives weight.
 - Only what has a reason to move moves. No idle fidget loops.
 - Frame 0 is a full picture (no fade-in on the first shot).
+- When a head tilts as one rigid group, every hair layer drawn behind the face rotates with it, on the same
+  pivot and at the same angle. In a test, back hair left outside the head group stayed still while the face
+  tilted; a delayed, larger follow-through swing read as the hair coming loose, not as momentum.
+- Keep line wobble and texture fixed (one seed) when vector drawings sit over photographs, footage or other
+  stable imagery. Boiling lines over a steady real background read as the whole picture shaking; measured
+  frame-to-frame change on a label dropped from about 10 to near 0 with a fixed seed. Boil suits all-drawn frames.
 
 ## Timeline
 
